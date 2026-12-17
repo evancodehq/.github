@@ -1,4 +1,4 @@
-<a href="https://evancode.dev"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/hero.webp" alt="إيفان كود، شركة برمجة يمنية. Evan Code, a software company in Yemen" width="100%"></a>
+<a href="https://evancode.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/hero-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/hero.webp" alt="إيفان كود، شركة برمجة يمنية. Evan Code, a software company in Yemen" width="100%"></picture></a>
 
 <div dir="rtl">
 
@@ -11,14 +11,14 @@
 </div>
 
 <p align="center" dir="rtl">
-<a href="https://evancode.dev/services/web"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-web.webp" alt="مواقع الشركات في اليمن، من إيفان كود" width="49%"></a>
-<a href="https://evancode.dev/services/stores"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-store.webp" alt="المتاجر الإلكترونية في اليمن، من إيفان كود" width="49%"></a>
-<a href="https://evancode.dev/services/apps"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-app.webp" alt="تطبيقات الجوال في اليمن، من إيفان كود" width="49%"></a>
-<a href="https://evancode.dev/services/accounting"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-accounting.webp" alt="الأنظمة المحاسبية في اليمن، من إيفان كود" width="49%"></a>
-<a href="https://evancode.dev/services/systems"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-systems.webp" alt="الأنظمة ولوحات التحكم في اليمن، من إيفان كود" width="49%"></a>
-<a href="https://evancode.dev/services/education"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-education.webp" alt="المنصات التعليمية في اليمن، من إيفان كود" width="49%"></a>
-<a href="https://evancode.dev/services/ai-bots"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-bots.webp" alt="بوتات واتساب في اليمن، من إيفان كود" width="49%"></a>
-<a href="https://evancode.dev/services/ai-agents"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-agents.webp" alt="وكلاء الذكاء الاصطناعي في اليمن، من إيفان كود" width="49%"></a>
+<a href="https://evancode.dev/services/web"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-web-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-web.webp" alt="مواقع الشركات في اليمن، من إيفان كود" width="49%"></picture></a>
+<a href="https://evancode.dev/services/stores"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-store-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-store.webp" alt="المتاجر الإلكترونية في اليمن، من إيفان كود" width="49%"></picture></a>
+<a href="https://evancode.dev/services/apps"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-app-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-app.webp" alt="تطبيقات الجوال في اليمن، من إيفان كود" width="49%"></picture></a>
+<a href="https://evancode.dev/services/accounting"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-accounting-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-accounting.webp" alt="الأنظمة المحاسبية في اليمن، من إيفان كود" width="49%"></picture></a>
+<a href="https://evancode.dev/services/systems"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-systems-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-systems.webp" alt="الأنظمة ولوحات التحكم في اليمن، من إيفان كود" width="49%"></picture></a>
+<a href="https://evancode.dev/services/education"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-education-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-education.webp" alt="المنصات التعليمية في اليمن، من إيفان كود" width="49%"></picture></a>
+<a href="https://evancode.dev/services/ai-bots"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-bots-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-bots.webp" alt="بوتات واتساب في اليمن، من إيفان كود" width="49%"></picture></a>
+<a href="https://evancode.dev/services/ai-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-agents-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/service-agents.webp" alt="وكلاء الذكاء الاصطناعي في اليمن، من إيفان كود" width="49%"></picture></a>
 </p>
 
 <div dir="rtl">
@@ -38,7 +38,7 @@
 
 </div>
 
-<a href="https://evancode.dev/book"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/contact.webp" alt="عندك مشروع؟ احجز مكالمة مجانية مع إيفان كود" width="100%"></a>
+<a href="https://evancode.dev/book"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evancodehq/.github/main/profile/contact-dark.webp"><img src="https://raw.githubusercontent.com/evancodehq/.github/main/profile/contact.webp" alt="عندك مشروع؟ احجز مكالمة مجانية مع إيفان كود" width="100%"></picture></a>
 
 ## Evan Code, a software company in Yemen
 
